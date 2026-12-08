@@ -277,3 +277,5 @@ https://www.mql5.com/en/articles/18884	no_test_results	Introduction to MQL5 (Par
 https://www.mql5.com/en/articles/18867	no_trading_logic	Automating Trading Strategies in MQL5 (Part 24): London Session Breakout System with Risk Management and Trailing Stops	len=4705 edge=3 proof=2 test=4 grid=0
 https://www.mql5.com/en/articles/18242	title:stock market	Data Science and ML (Part 46): Stock Markets Forecasting Using N-BEATS in Python	len=38713 edge=204 proof=13 test=49 grid=0
 https://www.mql5.com/en/articles/16323	no_trading_logic	Neural Networks in Trading: Hyperbolic Latent Diffusion Model (Final Part)	len=41021 edge=3 proof=16 test=6 grid=0
+https://www.mql5.com/en/articles/16306	no_test_results	Neural Networks in Trading: Hyperbolic Latent Diffusion Model (HypDiff)	len=38283 edge=37 proof=0 test=2 grid=0
+https://www.mql5.com/en/articles/16134	no_trading_logic	Developing a multi-currency Expert Advisor (Part 20): Putting in order the conveyor of automatic project optimization stages (I)	len=3541 edge=0 proof=1 test=0 grid=0
