@@ -284,3 +284,6 @@ https://www.mql5.com/en/articles/16315	no_trading_logic	Atomic Orbital Search (A
 https://www.mql5.com/en/articles/17520	no_test_results	MetaTrader 5 Machine Learning Blueprint (Part 1): Data Leakage and Timestamp Fixes	len=5712 edge=13 proof=1 test=1 grid=0
 https://www.mql5.com/en/articles/15899	no_test_results	Developing Advanced ICT Trading Systems: Implementing Order Blocks in an Indicator	len=5307 edge=10 proof=1 test=3 grid=0
 https://www.mql5.com/en/articles/18612	no_test_results	Installing MetaTrader 5 and Other MetaQuotes Apps on HarmonyOS NEXT	len=6865 edge=9 proof=0 test=4 grid=0
+https://www.mql5.com/en/articles/18319	title:dashboard	MQL5 Trading Tools (Part 3): Building a Multi-Timeframe Scanner Dashboard for Strategic Trading	len=42209 edge=149 proof=2 test=5 grid=0
+https://www.mql5.com/en/articles/16163	no_test_results	Neural Networks in Trading: Contrastive Pattern Transformer	len=45000 edge=11 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/18241	title:dashboard	Trading with the MQL5 Economic Calendar (Part 10): Draggable Dashboard and Interactive Hover Effects for Seamless News Navigation	len=45000 edge=179 proof=1 test=7 grid=0
