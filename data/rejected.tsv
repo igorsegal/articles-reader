@@ -279,3 +279,8 @@ https://www.mql5.com/en/articles/18242	title:stock market	Data Science and ML (P
 https://www.mql5.com/en/articles/16323	no_trading_logic	Neural Networks in Trading: Hyperbolic Latent Diffusion Model (Final Part)	len=41021 edge=3 proof=16 test=6 grid=0
 https://www.mql5.com/en/articles/16306	no_test_results	Neural Networks in Trading: Hyperbolic Latent Diffusion Model (HypDiff)	len=38283 edge=37 proof=0 test=2 grid=0
 https://www.mql5.com/en/articles/16134	no_trading_logic	Developing a multi-currency Expert Advisor (Part 20): Putting in order the conveyor of automatic project optimization stages (I)	len=3541 edge=0 proof=1 test=0 grid=0
+https://www.mql5.com/en/articles/18640	title:sqlite	Implementing Practical Modules from Other Languages in MQL5 (Part 01): Building the SQLite3 Library, Inspired by Python	len=45000 edge=19 proof=10 test=93 grid=0
+https://www.mql5.com/en/articles/16315	no_trading_logic	Atomic Orbital Search (AOS) algorithm: Modification	len=3172 edge=0 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/17520	no_test_results	MetaTrader 5 Machine Learning Blueprint (Part 1): Data Leakage and Timestamp Fixes	len=5712 edge=13 proof=1 test=1 grid=0
+https://www.mql5.com/en/articles/15899	no_test_results	Developing Advanced ICT Trading Systems: Implementing Order Blocks in an Indicator	len=5307 edge=10 proof=1 test=3 grid=0
+https://www.mql5.com/en/articles/18612	no_test_results	Installing MetaTrader 5 and Other MetaQuotes Apps on HarmonyOS NEXT	len=6865 edge=9 proof=0 test=4 grid=0
