@@ -1,0 +1,42 @@
+name: Collect articles
+# Сбор статей и простой отсев. 15 статей за запуск, паузы 5-15 с, остановка при 403/429/проверке на робота.
+# Запускается планировщиком VPS каждые 4 часа.
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: 'Сколько статей собрать за запуск'
+        default: '15'
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          pip install playwright beautifulsoup4 lxml
+          if [ ! -x /usr/bin/google-chrome ]; then playwright install --with-deps chromium; fi
+      - name: Collect
+        env:
+          XGB_BATCH: ${{ github.event.inputs.batch || '15' }}
+          PYTHONUTF8: '1'
+        run: python -u -m src.main
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data   # служебные папки исключены в .gitignore
+          if git diff --cached --quiet; then echo "нечего сохранять"; exit 0; fi
+          git commit -m "chore(data): scan update [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          echo "::error::не удалось отправить данные в репозиторий"; exit 1

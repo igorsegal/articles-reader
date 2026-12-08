@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*_key.txt
+data/jury_raw/
+data/debug/
+data/cache/
+data_test/
