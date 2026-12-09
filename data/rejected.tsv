@@ -308,3 +308,7 @@ https://www.mql5.com/en/articles/17693	no_trading_logic	Advanced Memory Manageme
 https://www.mql5.com/en/articles/15782	no_trading_logic	Archery Algorithm (AA)	len=37931 edge=5 proof=4 test=12 grid=0
 https://www.mql5.com/en/articles/17574	title:gui	Introduction to MQL5 (Part 14): A Beginner's Guide to Building Custom Indicators (III)	len=45000 edge=110 proof=2 test=0 grid=0
 https://www.mql5.com/en/articles/15688	no_test_results	Neural Networks in Trading: Hierarchical Vector Transformer (HiVT)	len=42109 edge=43 proof=1 test=3 grid=0
+https://www.mql5.com/en/articles/15360	no_test_results	Developing a multi-currency Expert Advisor (Part 17): Further preparation for real trading	len=7554 edge=23 proof=1 test=1 grid=0
+https://www.mql5.com/en/articles/15595	no_test_results	Neural Networks in Trading: A Complex Trajectory Prediction Method (Traj-LLM)	len=45000 edge=55 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/17350	martingale_grid	Automating Trading Strategies in MQL5 (Part 11): Developing a Multi-Level Grid Trading System	len=45000 edge=100 proof=109 test=4 grid=10
+https://www.mql5.com/en/articles/15546	no_test_results	Neural Networks in Trading: State Space Models	len=5864 edge=22 proof=2 test=0 grid=0
