@@ -318,3 +318,7 @@ https://www.mql5.com/en/articles/15556	no_test_results	William Gann methods (Par
 https://www.mql5.com/en/articles/17190	martingale_grid	Automating Trading Strategies in MQL5 (Part 7): Building a Grid Trading EA with Dynamic Lot Scaling	len=26364 edge=45 proof=85 test=11 grid=11
 https://www.mql5.com/en/articles/17155	title:canvas	Building a Keltner Channel Indicator with Custom Canvas Graphics in MQL5	len=44187 edge=131 proof=5 test=8 grid=0
 https://www.mql5.com/en/articles/15451	no_test_results	Neural Networks in Trading: Using Language Models for Time Series Forecasting	len=45000 edge=139 proof=1 test=0 grid=0
+https://www.mql5.com/en/articles/17121	no_test_results	Price Action Analysis Toolkit Development (Part 12): External Flow (III) TrendMap	len=45000 edge=122 proof=1 test=2 grid=0
+https://www.mql5.com/en/articles/17096	title:gui	Introduction to MQL5 (Part 12): A Beginner's Guide to Building Custom Indicators	len=45000 edge=306 proof=7 test=2 grid=0
+https://www.mql5.com/en/articles/15445	no_test_results	Chaos theory in trading (Part 2): Diving deeper	len=45000 edge=195 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/16984	no_test_results	Price Action Analysis Toolkit Development (Part 10): External Flow (II) VWAP	len=26158 edge=110 proof=1 test=3 grid=0
