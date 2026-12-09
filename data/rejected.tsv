@@ -312,3 +312,9 @@ https://www.mql5.com/en/articles/15360	no_test_results	Developing a multi-curren
 https://www.mql5.com/en/articles/15595	no_test_results	Neural Networks in Trading: A Complex Trajectory Prediction Method (Traj-LLM)	len=45000 edge=55 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/17350	martingale_grid	Automating Trading Strategies in MQL5 (Part 11): Developing a Multi-Level Grid Trading System	len=45000 edge=100 proof=109 test=4 grid=10
 https://www.mql5.com/en/articles/15546	no_test_results	Neural Networks in Trading: State Space Models	len=5864 edge=22 proof=2 test=0 grid=0
+https://www.mql5.com/en/articles/17250	no_test_results	Price Action Analysis Toolkit Development (Part 15): Introducing Quarters Theory (I) — Quarters Drawer Script	len=25490 edge=21 proof=0 test=4 grid=0
+https://www.mql5.com/en/articles/15498	no_test_results	Neural Networks in Trading: Injection of Global Information into Independent Channels (InjectTST)	len=45000 edge=15 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/15556	no_test_results	William Gann methods (Part I): Creating Gann Angles indicator	len=15151 edge=47 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/17190	martingale_grid	Automating Trading Strategies in MQL5 (Part 7): Building a Grid Trading EA with Dynamic Lot Scaling	len=26364 edge=45 proof=85 test=11 grid=11
+https://www.mql5.com/en/articles/17155	title:canvas	Building a Keltner Channel Indicator with Custom Canvas Graphics in MQL5	len=44187 edge=131 proof=5 test=8 grid=0
+https://www.mql5.com/en/articles/15451	no_test_results	Neural Networks in Trading: Using Language Models for Time Series Forecasting	len=45000 edge=139 proof=1 test=0 grid=0
