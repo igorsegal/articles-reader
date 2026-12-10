@@ -328,3 +328,5 @@ https://www.mql5.com/en/articles/15255	no_test_results	Neural Networks in Tradin
 https://www.mql5.com/en/articles/15332	no_test_results	Chaos theory in trading (Part 1): Introduction, application in financial markets and Lyapunov exponent	len=15339 edge=64 proof=2 test=0 grid=0
 https://www.mql5.com/en/articles/12000	no_test_results	Developing a Replay System (Part 56): Adapting the Modules	len=45000 edge=57 proof=0 test=4 grid=0
 https://www.mql5.com/en/articles/619	no_trading_logic	MetaTrader 5 on macOS	len=3183 edge=1 proof=1 test=2 grid=0
+https://www.mql5.com/en/articles/15085	no_trading_logic	Developing a multi-currency Expert Advisor (Part 14): Adaptive volume change in risk manager	len=35559 edge=7 proof=187 test=13 grid=0
+https://www.mql5.com/en/articles/15156	no_test_results	Neural Networks Made Easy (Part 96): Multi-Scale Feature Extraction (MSFformer)	len=45000 edge=66 proof=0 test=0 grid=0
