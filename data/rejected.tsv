@@ -330,3 +330,7 @@ https://www.mql5.com/en/articles/12000	no_test_results	Developing a Replay Syste
 https://www.mql5.com/en/articles/619	no_trading_logic	MetaTrader 5 on macOS	len=3183 edge=1 proof=1 test=2 grid=0
 https://www.mql5.com/en/articles/15085	no_trading_logic	Developing a multi-currency Expert Advisor (Part 14): Adaptive volume change in risk manager	len=35559 edge=7 proof=187 test=13 grid=0
 https://www.mql5.com/en/articles/15156	no_test_results	Neural Networks Made Easy (Part 96): Multi-Scale Feature Extraction (MSFformer)	len=45000 edge=66 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/15117	no_trading_logic	Neural Networks Made Easy (Part 95): Reducing Memory Consumption in Transformer Models	len=45000 edge=2 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/16404	title:dashboard	Trading with the MQL5 Economic Calendar (Part 5): Enhancing the Dashboard with Responsive Controls and Filter Buttons	len=45000 edge=367 proof=0 test=4 grid=0
+https://www.mql5.com/en/articles/16514	title:gui	Introduction to MQL5 (Part 10): A Beginner's Guide to Working with Built-in Indicators in MQL5	len=45000 edge=88 proof=19 test=4 grid=0
+https://www.mql5.com/en/articles/16386	title:dashboard	Trading with the MQL5 Economic Calendar (Part 4): Implementing Real-Time News Updates in the Dashboard	len=29425 edge=59 proof=9 test=8 grid=0
