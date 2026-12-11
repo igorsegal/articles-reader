@@ -353,3 +353,7 @@ https://www.mql5.com/en/articles/16084	title:panel	How to Create an Interactive 
 https://www.mql5.com/en/articles/11760	no_test_results	Developing a Replay System (Part 47): Chart Trade Project (VI)	len=45000 edge=55 proof=1 test=2 grid=0
 https://www.mql5.com/en/articles/16045	title:panel	Creating a Trading Administrator Panel in MQL5 (Part III): Extending Built-in Classes for Theme Management (II)	len=45000 edge=5 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/15962	title:telegram	Creating an MQL5-Telegram Integrated Expert Advisor (Part 7): Command Analysis for Indicator Automation on Charts	len=43857 edge=229 proof=0 test=6 grid=0
+https://www.mql5.com/en/articles/14812	no_trading_logic	Neural Networks Made Easy (Part 88): Time-Series Dense Encoder (TiDE)	len=3955 edge=0 proof=0 test=4 grid=0
+https://www.mql5.com/en/articles/15823	title:telegram	Creating an MQL5-Telegram Integrated Expert Advisor (Part 6): Adding Responsive Inline Buttons	len=45000 edge=28 proof=0 test=2 grid=0
+https://www.mql5.com/en/articles/15418	title:panel	Creating a Trading Administrator Panel in MQL5 (Part II): Enhancing Responsiveness and Quick Messaging	len=26524 edge=16 proof=5 test=2 grid=0
+https://www.mql5.com/en/articles/15750	title:telegram	Creating an MQL5-Telegram Integrated Expert Advisor (Part 5): Sending Commands from Telegram to MQL5 and Receiving Real-Time Responses	len=3231 edge=0 proof=0 test=0 grid=0
