@@ -361,3 +361,7 @@ https://www.mql5.com/en/articles/15706	title:telegram	Creating an MQL5-Telegram 
 https://www.mql5.com/en/articles/14615	no_test_results	Neural Networks Made Easy (Part 83): The "Conformer" Spatio-Temporal Continuous Attention Transformer Algorithm	len=45000 edge=17 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/11701	no_test_results	Developing a Replay System (Part 45): Chart Trade Project (IV)	len=45000 edge=44 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/11690	no_test_results	Developing a Replay System (Part 44): Chart Trade Project (III)	len=38515 edge=18 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/15616	title:telegram	Creating an MQL5-Telegram Integrated Expert Advisor (Part 3): Sending Chart Screenshots with Captions from MQL5 to Telegram	len=45000 edge=18 proof=1 test=4 grid=0
+https://www.mql5.com/en/articles/15495	title:telegram	Creating an MQL5-Telegram Integrated Expert Advisor (Part 2): Sending Signals from MQL5 to Telegram	len=45000 edge=53 proof=55 test=4 grid=0
+https://www.mql5.com/en/articles/15457	title:telegram	Creating an MQL5-Telegram Integrated Expert Advisor (Part 1): Sending Messages from MQL5 to Telegram	len=40069 edge=10 proof=21 test=7 grid=0
+https://www.mql5.com/en/articles/15394	title:gui	Implementing a Bollinger Bands Trading Strategy with MQL5: A Step-by-Step Guide	len=31993 edge=86 proof=37 test=4 grid=0
