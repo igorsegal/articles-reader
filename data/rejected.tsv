@@ -366,3 +366,9 @@ https://www.mql5.com/en/articles/15495	title:telegram	Creating an MQL5-Telegram 
 https://www.mql5.com/en/articles/15457	title:telegram	Creating an MQL5-Telegram Integrated Expert Advisor (Part 1): Sending Messages from MQL5 to Telegram	len=40069 edge=10 proof=21 test=7 grid=0
 https://www.mql5.com/en/articles/15394	title:gui	Implementing a Bollinger Bands Trading Strategy with MQL5: A Step-by-Step Guide	len=31993 edge=86 proof=37 test=4 grid=0
 https://www.mql5.com/en/articles/14569	no_test_results	Neural networks made easy (Part 82): Ordinary Differential Equation models (NeuralODE)	len=45000 edge=14 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/15319	no_test_results	Price-Driven CGI Model: Advanced Data Post-Processing and Implementation	len=23347 edge=14 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/15356	title:dashboard	Creating a Dynamic Multi-Symbol, Multi-Period Relative Strength Indicator (RSI) Indicator Dashboard in MQL5	len=45000 edge=30 proof=0 test=2 grid=0
+https://www.mql5.com/en/articles/14505	title:gui	Neural Networks Made Easy (Part 81): Context-Guided Motion Analysis (CCMR)	len=45000 edge=59 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/11652	no_test_results	Developing a Replay System (Part 42): Chart Trade Project (I)	len=27672 edge=76 proof=0 test=2 grid=0
+https://www.mql5.com/en/articles/15040	no_trading_logic	Build Self Optimizing Expert Advisors With MQL5 And Python	len=3533 edge=3 proof=1 test=1 grid=0
+https://www.mql5.com/en/articles/14445	no_test_results	Neural networks made easy (Part 80): Graph Transformer Generative Adversarial Model (GTGAN)	len=45000 edge=21 proof=1 test=0 grid=0
