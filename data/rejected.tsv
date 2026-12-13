@@ -394,3 +394,12 @@ https://www.mql5.com/en/articles/14899	no_test_results	Building A Candlestick Tr
 https://www.mql5.com/en/articles/14044	no_test_results	Neural networks made easy (Part 72): Trajectory prediction in noisy environments	len=45000 edge=77 proof=2 test=1 grid=0
 https://www.mql5.com/en/articles/14518	martingale_grid	Modified Grid-Hedge EA in MQL5 (Part IV): Optimizing Simple Grid Strategy (I)	len=26557 edge=29 proof=50 test=2 grid=10
 https://www.mql5.com/en/articles/14853	no_test_results	Building A Candlestick Trend Constraint Model(Part 3): Detecting changes in trends while using this system	len=24321 edge=163 proof=3 test=0 grid=0
+https://www.mql5.com/en/articles/11591	no_test_results	Developing a Replay System (Part 38): Paving the Path (II)	len=24104 edge=128 proof=0 test=4 grid=0
+https://www.mql5.com/en/articles/14481	title:gui	Custom Indicators (Part 1): A Step-by-Step Introductory Guide to Developing Simple Custom Indicators in MQL5	len=45000 edge=373 proof=3 test=2 grid=0
+https://www.mql5.com/en/articles/11585	no_test_results	Developing a Replay System (Part 37): Paving the Path (I)	len=23046 edge=95 proof=1 test=1 grid=0
+https://www.mql5.com/en/articles/13912	title:gui	Neural networks made easy (Part 68): Offline Preference-guided Policy Optimization	len=45000 edge=15 proof=54 test=7 grid=0
+https://www.mql5.com/en/articles/11510	no_test_results	Developing a Replay System (Part 36): Making Adjustments (II)	len=31918 edge=13 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/13897	no_trading_logic	Creating a market making algorithm in MQL5	len=3015 edge=2 proof=3 test=0 grid=0
+https://www.mql5.com/en/articles/11484	no_trading_logic	Developing a Replay System (Part 34): Order System (III)	len=26475 edge=1 proof=4 test=7 grid=0
+https://www.mql5.com/en/articles/13854	no_trading_logic	Neural networks made easy (Part 67): Using past experience to solve new tasks	len=3484 edge=0 proof=5 test=11 grid=0
+https://www.mql5.com/en/articles/13819	no_test_results	Neural networks made easy (Part 66): Exploration problems in offline learning	len=6260 edge=11 proof=0 test=0 grid=0
