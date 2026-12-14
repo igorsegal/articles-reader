@@ -437,3 +437,6 @@ https://www.mql5.com/en/articles/12638	no_trading_logic	Neural networks made eas
 https://www.mql5.com/en/articles/13496	no_trading_logic	Integrate Your Own LLM into EA (Part 2): Example of Environment Deployment	len=21346 edge=7 proof=0 test=5 grid=0
 https://www.mql5.com/en/articles/13495	no_trading_logic	Integrate Your Own LLM into EA (Part 1): Hardware and Environment Deployment	len=15398 edge=4 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/13466	no_trading_logic	Learn how to deal with date and time in MQL5	len=3112 edge=0 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/13586	title:gui	Launching MetaTrader VPS: A step-by-step guide for first-time users	len=5787 edge=14 proof=1 test=0 grid=0
+https://www.mql5.com/en/articles/13470	no_trading_logic	How to create a simple Multi-Currency Expert Advisor using MQL5 (Part 2): Indicator Signals: Multi Timeframe Parabolic SAR Indicator	len=6740 edge=7 proof=18 test=9 grid=0
+https://www.mql5.com/en/articles/10797	no_test_results	Developing a Replay System — Market simulation (Part 08): Locking the indicator	len=30659 edge=90 proof=0 test=1 grid=0
