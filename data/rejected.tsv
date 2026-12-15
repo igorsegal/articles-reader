@@ -452,3 +452,11 @@ https://www.mql5.com/en/articles/10671	martingale_grid	Automated exchange grid t
 https://www.mql5.com/en/articles/12515	no_trading_logic	Experiments with neural networks (Part 6): Perceptron as a self-sufficient tool for price forecast	len=3217 edge=4 proof=6 test=6 grid=0
 https://www.mql5.com/en/articles/11305	no_trading_logic	Creating an EA that works automatically (Part 12): Automation (IV)	len=32866 edge=4 proof=1 test=10 grid=0
 https://www.mql5.com/en/articles/12570	no_test_results	How to create a custom True Strength Index indicator using MQL5	len=29984 edge=186 proof=0 test=2 grid=0
+https://www.mql5.com/en/articles/11293	no_trading_logic	Creating an EA that works automatically (Part 11): Automation (III)	len=38482 edge=6 proof=3 test=10 grid=0
+https://www.mql5.com/en/articles/11286	no_trading_logic	Creating an EA that works automatically (Part 10): Automation (II)	len=32714 edge=1 proof=1 test=5 grid=0
+https://www.mql5.com/en/articles/11281	no_trading_logic	Creating an EA that works automatically (Part 09): Automation (I)	len=8850 edge=0 proof=1 test=3 grid=0
+https://www.mql5.com/en/articles/12202	no_trading_logic	Experiments with neural networks (Part 4): Templates	len=45000 edge=4 proof=8 test=8 grid=0
+https://www.mql5.com/en/articles/12510	no_test_results	How to create a custom indicator (Heiken Ashi) using MQL5	len=29599 edge=158 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/11876	no_trading_logic	Neural networks made easy (Part 36): Relational Reinforcement Learning	len=4671 edge=5 proof=5 test=13 grid=0
+https://www.mql5.com/en/articles/12479	no_trading_logic	How to detect trends and chart patterns using MQL5	len=5600 edge=4 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/12134	no_trading_logic	Moral expectation in trading	len=14216 edge=6 proof=53 test=3 grid=0
