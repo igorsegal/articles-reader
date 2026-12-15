@@ -460,3 +460,8 @@ https://www.mql5.com/en/articles/12510	no_test_results	How to create a custom in
 https://www.mql5.com/en/articles/11876	no_trading_logic	Neural networks made easy (Part 36): Relational Reinforcement Learning	len=4671 edge=5 proof=5 test=13 grid=0
 https://www.mql5.com/en/articles/12479	no_trading_logic	How to detect trends and chart patterns using MQL5	len=5600 edge=4 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/12134	no_trading_logic	Moral expectation in trading	len=14216 edge=6 proof=53 test=3 grid=0
+https://www.mql5.com/en/articles/11256	no_trading_logic	Creating an EA that works automatically (Part 07): Account types (II)	len=27796 edge=5 proof=2 test=2 grid=0
+https://www.mql5.com/en/articles/11241	no_trading_logic	Creating an EA that works automatically (Part 06): Account types (I)	len=33382 edge=4 proof=1 test=2 grid=0
+https://www.mql5.com/en/articles/11237	no_trading_logic	Creating an EA that works automatically (Part 05): Manual triggers (II)	len=43076 edge=1 proof=4 test=1 grid=0
+https://www.mql5.com/en/articles/11232	no_trading_logic	Creating an EA that works automatically (Part 04): Manual triggers (I)	len=21590 edge=1 proof=3 test=4 grid=0
+https://www.mql5.com/en/articles/11226	no_trading_logic	Creating an EA that works automatically (Part 03): New functions	len=42185 edge=6 proof=19 test=2 grid=0
