@@ -447,3 +447,8 @@ https://www.mql5.com/en/articles/10543	no_trading_logic	Developing a Replay Syst
 https://www.mql5.com/en/articles/12809	no_trading_logic	Revisiting an Old Trend Trading Strategy: Two Stochastic oscillators, a MA and Fibonacci	len=3656 edge=4 proof=1 test=0 grid=0
 https://www.mql5.com/en/articles/12903	title:panel	Creating Graphical Panels Became Easy in MQL5	len=32637 edge=3 proof=2 test=0 grid=0
 https://www.mql5.com/en/articles/12880	title:gui	Improve Your Trading Charts With Interactive GUI's in MQL5 (Part II): Movable GUI (II)	len=6729 edge=0 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/11438	no_trading_logic	Creating an EA that works automatically (Part 15): Automation (VII)	len=3855 edge=0 proof=0 test=24 grid=0
+https://www.mql5.com/en/articles/10671	martingale_grid	Automated exchange grid trading using stop pending orders on Moscow Exchange (MOEX)	len=5530 edge=10 proof=11 test=0 grid=8
+https://www.mql5.com/en/articles/12515	no_trading_logic	Experiments with neural networks (Part 6): Perceptron as a self-sufficient tool for price forecast	len=3217 edge=4 proof=6 test=6 grid=0
+https://www.mql5.com/en/articles/11305	no_trading_logic	Creating an EA that works automatically (Part 12): Automation (IV)	len=32866 edge=4 proof=1 test=10 grid=0
+https://www.mql5.com/en/articles/12570	no_test_results	How to create a custom True Strength Index indicator using MQL5	len=29984 edge=186 proof=0 test=2 grid=0
