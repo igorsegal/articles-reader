@@ -512,3 +512,10 @@ https://www.mql5.com/en/articles/8586	no_test_results	Use MQL5.community channel
 https://www.mql5.com/en/articles/5486	no_trading_logic	Programming a Deep Neural Network from Scratch using MQL Language	len=3715 edge=2 proof=3 test=2 grid=0
 https://www.mql5.com/en/articles/9929	no_trading_logic	Dealing with Time (Part 2): The Functions	len=3015 edge=4 proof=2 test=2 grid=0
 https://www.mql5.com/en/articles/7815	no_test_results	Exploring options for creating multicolored candlesticks	len=23702 edge=94 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/20836	title:gui	Neural Networks in Trading: Spatially Guided Aggregation of Market Events (STFlow)	len=34238 edge=74 proof=3 test=3 grid=0
+https://www.mql5.com/en/articles/25457	title:panel	Practical MQL5 Utilities (Part 1): Trade Journal Analytics Panel	len=45000 edge=104 proof=87 test=9 grid=0
+https://www.mql5.com/en/articles/20891	title:gui	Neural Networks in Trading: Spatially Guided Aggregation of Market Events (Core Modules)	len=35455 edge=64 proof=1 test=3 grid=0
+https://www.mql5.com/en/articles/9711	no_trading_logic	Better Programmer (Part 02): Stop doing these 5 things to become a successful MQL5 programmer	len=12433 edge=7 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/9198	no_trading_logic	Swaps (Part I): Locking and Synthetic Positions	len=3006 edge=0 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/8845	no_trading_logic	Brute force approach to pattern search (Part IV): Minimal functionality	len=3464 edge=1 proof=5 test=4 grid=0
+https://www.mql5.com/en/articles/9146	no_trading_logic	Other classes in DoEasy library (Part 66): MQL5.com Signals collection class	len=3978 edge=0 proof=2 test=0 grid=0
