@@ -92,7 +92,9 @@ def _run_inner() -> dict:
     # Курсор двигается всегда: от модели он не зависит.
     save_cursor(next_cursor)
     print(f"Отсеяно фильтром 1: {len(articles) - kept}, в очередь: {kept}. Курсор сохранён: {next_cursor}")
-    return {"collected": len(articles), "dropped_by_filter1": len(articles) - kept,
+    forward = sum(1 for a in articles if a.get("pass") == "forward")
+    print(f"Из них вперёд (новые после начала сбора): {forward}, вглубь: {len(articles) - forward}")
+    return {"collected": len(articles), "forward": forward, "dropped_by_filter1": len(articles) - kept,
             "queued": kept, "blocked": bool(next_cursor.get("blocked_utc")), "cursor": next_cursor}
 
 

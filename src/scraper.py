@@ -19,6 +19,11 @@ CURSOR_PATH = os.path.join(DATA_DIR, "cursor.json")
 BATCH_LIMIT = int(os.getenv("XGB_BATCH", "15"))  # тест: XGB_BATCH=5
 CUTOFF_YEAR = 2018
 SECTIONS_ORDER = 2  # номер порядка разделов; при смене порядка курсор начинает с первого раздела (2: сначала торговые системы)
+# Проход вперёд: статьи, вышедшие после начала сбора, берутся по порядку от старых к новым, пока не дойдём до сегодняшних.
+# Потом каждый запуск просто подбирает свежие. Вглубь сбор идёт как раньше, на оставшиеся места в порции.
+FORWARD_SECTION = TARGET_SECTIONS[0]
+FORWARD_LIMIT = int(os.getenv("XGB_FORWARD", "7"))  # не больше статей вперёд за запуск
+FORWARD_MAX_PAGES = 10  # если за 10 страниц не нашлось уже виденной статьи, проход вперёд не идёт (чтобы не пропустить статьи)
 def load_seen_urls() -> Set[str]:
     if not os.path.exists(SEEN_URLS_PATH):
         return set()
@@ -177,6 +182,63 @@ def _debug_dump(link: str, html: str, n: int) -> None:
         f.write(html)
 
 
+def collect_forward(page, seen_urls: Set[str], collected: List[Dict], request_counter: int) -> Tuple[int, bool]:
+    """Проход вперёд. Листаем раздел с первой страницы, пока не встретим уже виденную статью:
+    всё, что выше неё, вышло позже. Берём эти статьи от старых к новым, не больше FORWARD_LIMIT.
+    Возвращает (число запросов, была ли блокировка)."""
+    if not seen_urls or FORWARD_LIMIT <= 0:
+        return request_counter, False  # сбор ещё не начинался: границы нет
+    new_links: List[str] = []
+    found_seen = False
+    for page_num in range(1, FORWARD_MAX_PAGES + 1):
+        page_url = f"{FORWARD_SECTION}/page{page_num}" if page_num > 1 else FORWARD_SECTION
+        if request_counter > 0:
+            polite_sleep(request_counter)
+        html = fetch_html_browser(page, page_url)
+        request_counter += 1
+        if html == "BLOCKED":
+            print(f"[BLOCKED] {page_url}: остановка сбора")
+            return request_counter, True
+        links = extract_article_links(html) if html else []
+        if not links:
+            break
+        for link in links:
+            if link in seen_urls:
+                found_seen = True
+                break
+            if link not in new_links:
+                new_links.append(link)
+        if found_seen:
+            break
+    if not found_seen:
+        print(f"[ВПЕРЁД] за {FORWARD_MAX_PAGES} страниц не нашлось виденной статьи: проход вперёд пропущен")
+        return request_counter, False
+    print(f"[ВПЕРЁД] новых статей после начала сбора: {len(new_links)}, за этот запуск не больше {FORWARD_LIMIT}")
+    taken = 0
+    for link in reversed(new_links):  # от старых к новым
+        if taken >= FORWARD_LIMIT or len(collected) >= BATCH_LIMIT:
+            break
+        polite_sleep(request_counter)
+        html = fetch_html_browser(page, link)
+        request_counter += 1
+        if html == "BLOCKED":
+            print(f"[BLOCKED] {link}: остановка сбора")
+            return request_counter, True
+        if not html:
+            # не открылась: дальше не идём, иначе более новая статья станет границей и эта потеряется
+            print(f"[ВПЕРЁД] не открылась {link}: продолжим в следующий раз")
+            break
+        parsed = parse_article_page(html, link)
+        seen_urls.add(link)
+        if not parsed:
+            append_seen_url(link)
+            continue
+        parsed["pass"] = "forward"
+        collected.append(parsed)
+        taken += 1
+    return request_counter, False
+
+
 def collect_batch() -> Tuple[List[Dict], Dict]:
     from playwright.sync_api import sync_playwright
     seen_urls = load_seen_urls()
@@ -211,6 +273,7 @@ def collect_batch() -> Tuple[List[Dict], Dict]:
         context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
         page = context.new_page()
         try:
+            request_counter, blocked = collect_forward(page, seen_urls, collected, request_counter)
             while (
                 len(collected) < BATCH_LIMIT
                 and not next_cursor.get("backfill_completed", False)

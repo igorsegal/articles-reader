@@ -90,5 +90,22 @@ check(all(not x["url"].endswith("/1000") for x in g) and len(g) == 3, "прос�
 # I новый курсор не сбрасывается
 json.dump({"section_idx": 1, "backfill_page": 3, "cutoff_year": 2018, "backfill_completed": False, "order": sc.SECTIONS_ORDER}, open(sc.CURSOR_PATH, "w"))
 g, c = run(A, "I новый курсор")
-check(REQ[0].endswith("/mt5/machine_learning/page3"), "курсор нового порядка продолжается со своего места")
+check(REQ[0].endswith("/mt5/trading_systems"), "сначала проход вперёд смотрит первую страницу торговых систем")
+check(any(r.endswith("/mt5/machine_learning/page3") for r in REQ), "курсор нового порядка продолжается со своего места")
+# J проход вперёд: на первой странице сверху 3 новые статьи, ниже уже виденные; берутся от старых к новым
+json.dump({"section_idx": 0, "backfill_page": 5, "cutoff_year": 2018, "backfill_completed": False, "order": sc.SECTIONS_ORDER}, open(sc.CURSOR_PATH, "w"))
+open(sc.SEEN_URLS_PATH, "w").write("".join(f"https://www.mql5.com/en/articles/{1000+i}\n" for i in range(3, 8)))
+g, c = run(A, "J проход вперёд")
+check([x["url"][-4:] for x in g] == ["1002", "1001", "1000"], "взяты 3 новые статьи от старых к новым: " + ",".join(x["url"][-4:] for x in g))
+check(all(x.get("pass") == "forward" for x in g), "все помечены как проход вперёд")
+check(c["backfill_page"] == 5, "закладка вглубь не сдвинулась")
+check(sum(1 for r in REQ if isl(r)) == 1, "для прохода вперёд открыта одна страница списка")
+# K статья прохода вперёд не открылась: дальше вперёд не идём, чтобы её не потерять
+open(sc.SEEN_URLS_PATH, "w").write("".join(f"https://www.mql5.com/en/articles/{1000+i}\n" for i in range(3, 8)))
+def K(url):
+    if isl(url): return (200, LIST)
+    return (200, "") if url.endswith("/1002") else (200, art_html(url.split("/")[-1]))
+g, c = run(K, "K не открылась старейшая новая")
+check(not any(x.get("pass") == "forward" for x in g), "вперёд ничего не взято, 1002 ждёт следующего запуска")
+check(all(x["url"][-4:] != "1002" for x in g), "1002 не взята")
 print("ИТОГ:", "ВСЕ ПРОВЕРКИ ПРОШЛИ" if ok else "ЕСТЬ ОШИБКИ")
