@@ -495,3 +495,9 @@ https://www.mql5.com/en/articles/11050	no_test_results	Learn how to design a tra
 https://www.mql5.com/en/articles/10983	title:stock market	Data Science and Machine Learning (Part 04): Predicting Current Stock Market Crash	len=22914 edge=76 proof=13 test=52 grid=0
 https://www.mql5.com/en/articles/10301	no_trading_logic	Multiple indicators on one chart (Part 06): Turning MetaTrader 5 into a RAD system (II)	len=15840 edge=5 proof=4 test=4 grid=0
 https://www.mql5.com/en/articles/10928	no_trading_logic	Data Science and Machine Learning (Part 03): Matrix Regressions	len=34149 edge=1 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/10277	no_trading_logic	Multiple indicators on one chart (Part 05): Turning MetaTrader 5 into a RAD system (I)	len=25565 edge=7 proof=1 test=2 grid=0
+https://www.mql5.com/en/articles/10241	no_test_results	Multiple indicators on one chart (Part 04): Advancing to an Expert Advisor	len=6267 edge=24 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/10715	no_test_results	Learn how to design a trading system by ADX	len=3582 edge=11 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/10479	no_test_results	What you can do with Moving Averages	len=3871 edge=12 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/10249	no_test_results	MVC design pattern and its application (Part 2): Diagram of interaction between the three components	len=29049 edge=67 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/10212	martingale_grid	The correct way to choose an Expert Advisor from the Market	len=7310 edge=10 proof=14 test=9 grid=4
