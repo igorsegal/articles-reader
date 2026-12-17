@@ -526,3 +526,9 @@ https://www.mql5.com/en/articles/8826	title:martingale	Machine learning in Grid 
 https://www.mql5.com/en/articles/9010	no_trading_logic	Prices in DoEasy library (part 63): Depth of Market and its abstract request class	len=6914 edge=2 proof=2 test=0 grid=0
 https://www.mql5.com/en/articles/9025	no_trading_logic	Neural networks made easy (Part 11): A take on GPT	len=3361 edge=1 proof=2 test=3 grid=0
 https://www.mql5.com/en/articles/8952	no_trading_logic	Prices in DoEasy library (part 61): Collection of symbol tick series	len=45000 edge=7 proof=4 test=10 grid=0
+https://www.mql5.com/en/articles/20984	no_test_results	Neural Networks in Trading: Perturbed State-Space Models for Analyzing Market Dynamics (Encoder)	len=39871 edge=44 proof=2 test=2 grid=0
+https://www.mql5.com/en/articles/8807	no_trading_logic	Self-adapting algorithm (Part III): Abandoning optimization	len=3295 edge=5 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/8909	no_trading_logic	Neural networks made easy (Part 10): Multi-Head Attention	len=45000 edge=2 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/8767	no_trading_logic	Developing a self-adapting algorithm (Part II): Improving efficiency	len=3357 edge=1 proof=8 test=6 grid=0
+https://www.mql5.com/en/articles/8411	no_test_results	The market and the physics of its global patterns	len=4761 edge=8 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/8616	no_test_results	Developing a self-adapting algorithm (Part I): Finding a basic pattern	len=4212 edge=9 proof=0 test=0 grid=0
