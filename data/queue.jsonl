@@ -425,3 +425,11 @@
 {"url": "https://www.mql5.com/en/articles/9168", "title": "MVC design pattern and its possible application", "published_year": 2021}
 {"url": "https://www.mql5.com/en/articles/9207", "title": "Neural networks made easy (Part 13): Batch Normalization", "published_year": 2021}
 {"url": "https://www.mql5.com/en/articles/9112", "title": "Neural networks made easy (Part 12): Dropout", "published_year": 2021}
+{"url": "https://www.mql5.com/en/articles/25291", "title": "Detecting Unadjusted Stock Splits in MQL5 Price History", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/25306", "title": "Why Did My Positions Close? Close-Reason Statistics from DEAL_REASON in MQL5", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/20960", "title": "Neural Networks in Trading: Perturbed State-Space Models for Analyzing Market Dynamics", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/25050", "title": "False Discoveries in Your Own Strategy Screen: Benjamini–Hochberg, a Block-Bootstrap Max-t Test, and a Surrogate-Data Audit for MetaTrader 5", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/25317", "title": "Rebuilding the Account Balance from Deals in MQL5: A History Reconciliation Class", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/9095", "title": "Prices and Signals in DoEasy library (Part 65): Depth of Market collection and the class for working with MQL5.com Signals", "published_year": 2021}
+{"url": "https://www.mql5.com/en/articles/8859", "title": "Self-adapting algorithm (Part IV): Additional functionality and tests", "published_year": 2021}
+{"url": "https://www.mql5.com/en/articles/8988", "title": "Prices in DoEasy library (part 62): Updating tick series in real time, preparation for working with Depth of Market", "published_year": 2021}

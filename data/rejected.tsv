@@ -519,3 +519,10 @@ https://www.mql5.com/en/articles/9711	no_trading_logic	Better Programmer (Part 0
 https://www.mql5.com/en/articles/9198	no_trading_logic	Swaps (Part I): Locking and Synthetic Positions	len=3006 edge=0 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/8845	no_trading_logic	Brute force approach to pattern search (Part IV): Minimal functionality	len=3464 edge=1 proof=5 test=4 grid=0
 https://www.mql5.com/en/articles/9146	no_trading_logic	Other classes in DoEasy library (Part 66): MQL5.com Signals collection class	len=3978 edge=0 proof=2 test=0 grid=0
+https://www.mql5.com/en/articles/20905	title:gui	Neural Networks in Trading: Spatially Guided Aggregation of Market Events (Encoders)	len=45000 edge=65 proof=3 test=1 grid=0
+https://www.mql5.com/en/articles/20935	title:gui	Neural Networks in Trading: Spatially Guided Aggregation of Market Events (Conclusion)	len=37996 edge=78 proof=22 test=11 grid=0
+https://www.mql5.com/en/articles/9044	no_test_results	Prices in DoEasy library (Part 64): Depth of Market, classes of DOM snapshot and snapshot series objects	len=45000 edge=8 proof=1 test=2 grid=0
+https://www.mql5.com/en/articles/8826	title:martingale	Machine learning in Grid and Martingale trading systems. Would you bet on it?	len=28385 edge=49 proof=65 test=27 grid=14
+https://www.mql5.com/en/articles/9010	no_trading_logic	Prices in DoEasy library (part 63): Depth of Market and its abstract request class	len=6914 edge=2 proof=2 test=0 grid=0
+https://www.mql5.com/en/articles/9025	no_trading_logic	Neural networks made easy (Part 11): A take on GPT	len=3361 edge=1 proof=2 test=3 grid=0
+https://www.mql5.com/en/articles/8952	no_trading_logic	Prices in DoEasy library (part 61): Collection of symbol tick series	len=45000 edge=7 proof=4 test=10 grid=0
