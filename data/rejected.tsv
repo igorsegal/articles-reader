@@ -596,3 +596,11 @@ https://www.mql5.com/en/articles/6834	no_test_results	Evaluating the ability of 
 https://www.mql5.com/en/articles/6482	title:library for	Library for easy and quick development of MetaTrader programs (part VII): StopLimit order activation events, preparing the functionality for order and position modification events	len=3230 edge=0 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/6383	title:library for	Library for easy and quick development of MetaTrader programs (part VI): Netting account events	len=45000 edge=6 proof=47 test=3 grid=0
 https://www.mql5.com/en/articles/6211	title:library for	Library for easy and quick development of MetaTrader programs (part V): Classes and collection of trading events, sending events to the program	len=45000 edge=5 proof=17 test=3 grid=0
+https://www.mql5.com/en/articles/5724	title:library for	Library for easy and quick development of MetaTrader programs (part IV): Trading events	len=45000 edge=4 proof=9 test=3 grid=0
+https://www.mql5.com/en/articles/5596	martingale_grid	Developing a cross-platform grider EA	len=45000 edge=13 proof=106 test=15 grid=7
+https://www.mql5.com/en/articles/5798	no_test_results	A DLL for MQL5 in 10 Minutes (Part II): Creating with Visual Studio 2017	len=23853 edge=11 proof=1 test=1 grid=0
+https://www.mql5.com/en/articles/5687	title:library for	Library for easy and quick development of MetaTrader programs (part III). Collection of market orders and positions, search and sorting	len=45000 edge=0 proof=9 test=12 grid=0
+https://www.mql5.com/en/articles/5669	title:library for	Library for easy and quick development of MetaTrader programs (part II). Collection of historical orders and deals	len=45000 edge=6 proof=20 test=7 grid=0
+https://www.mql5.com/en/articles/5654	title:library for	Library for easy and quick development of MetaTrader programs (part I). Concept, data management and first results	len=45000 edge=8 proof=24 test=1 grid=0
+https://www.mql5.com/en/articles/5269	title:martingale	Martingale as the basis for a long-term trading strategy	len=21347 edge=16 proof=51 test=17 grid=35
+https://www.mql5.com/en/articles/5220	no_trading_logic	Gap - a profitable strategy or 50/50?	len=3030 edge=6 proof=2 test=0 grid=0
