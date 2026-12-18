@@ -604,3 +604,8 @@ https://www.mql5.com/en/articles/5669	title:library for	Library for easy and qui
 https://www.mql5.com/en/articles/5654	title:library for	Library for easy and quick development of MetaTrader programs (part I). Concept, data management and first results	len=45000 edge=8 proof=24 test=1 grid=0
 https://www.mql5.com/en/articles/5269	title:martingale	Martingale as the basis for a long-term trading strategy	len=21347 edge=16 proof=51 test=17 grid=35
 https://www.mql5.com/en/articles/5220	no_trading_logic	Gap - a profitable strategy or 50/50?	len=3030 edge=6 proof=2 test=0 grid=0
+https://www.mql5.com/en/articles/5008	martingale_grid	Reversing: The holy grail or a dangerous delusion?	len=28813 edge=106 proof=198 test=27 grid=8
+https://www.mql5.com/en/articles/5226	no_test_results	50,000 completed orders in the MQL5.com Freelance service	len=5454 edge=11 proof=1 test=2 grid=0
+https://www.mql5.com/en/articles/5178	no_test_results	Trading account monitoring is an indispensable trader's tool	len=6741 edge=13 proof=2 test=2 grid=0
+https://www.mql5.com/en/articles/4368	martingale_grid	How to create Requirements Specification for ordering a trading robot	len=34169 edge=160 proof=39 test=19 grid=7
+https://www.mql5.com/en/articles/4951	martingale_grid	Visual strategy builder. Creating trading robots without programming	len=31914 edge=74 proof=84 test=11 grid=4
