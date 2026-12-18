@@ -4,11 +4,13 @@ import re
 import time
 
 try:
-    from src.scraper import append_seen_url, collect_batch, save_cursor
+    from src.scraper import append_seen_url, collect_batch, load_seen_urls, save_cursor
     from src.prefilter import prefilter, stats
+    from src.sources_en import collect_en
 except ImportError:
-    from scraper import append_seen_url, collect_batch, save_cursor
+    from scraper import append_seen_url, collect_batch, load_seen_urls, save_cursor
     from prefilter import prefilter, stats
+    from sources_en import collect_en
 
 QUEUE_PATH = os.path.join(os.getenv("XGB_DATA", "data"), "queue.jsonl")
 REJECTED_LOG = os.path.join(os.getenv("XGB_DATA", "data"), "rejected.tsv")
@@ -74,7 +76,31 @@ def run() -> None:
             f.write(json.dumps(status, ensure_ascii=False) + "\n")
 
 
+def run_english() -> dict:
+    """Английские источники (ленты, без браузера). Любой сбой здесь не мешает сбору MQL5."""
+    if os.getenv("XGB_EN", "1") == "0":
+        return {"en_queued": 0, "en_dropped": 0}
+    queued = dropped = 0
+    try:
+        for it in collect_en(load_seen_urls()):
+            art = {"url": it["url"], "title": it["title"], "published_year": it["published_year"],
+                   "text": it.get("summary", "")}
+            if it["queue"]:
+                save_candidate(art)
+                queued += 1
+                print(f"  [EN В ОЧЕРЕДЬ] {it['source']} | {art['published_year']} | {art['title'][:70]} | {art['url']}")
+            else:
+                log_rejected(art, "en:" + str(it["reason"]))
+                dropped += 1
+            append_seen_url(art["url"])
+    except Exception as e:
+        print(f"[EN] сбой английских источников: {type(e).__name__}: {e}")
+    print(f"Английские источники: в очередь {queued}, отсеяно {dropped}")
+    return {"en_queued": queued, "en_dropped": dropped}
+
+
 def _run_inner() -> dict:
+    en = run_english()
     print("Сбор статей MQL5 и предварительный отбор")
     articles, next_cursor = collect_batch()
     print(f"Собрано статей: {len(articles)}")
@@ -94,7 +120,7 @@ def _run_inner() -> dict:
     print(f"Отсеяно фильтром 1: {len(articles) - kept}, в очередь: {kept}. Курсор сохранён: {next_cursor}")
     forward = sum(1 for a in articles if a.get("pass") == "forward")
     print(f"Из них вперёд (новые после начала сбора): {forward}, вглубь: {len(articles) - forward}")
-    return {"collected": len(articles), "forward": forward, "dropped_by_filter1": len(articles) - kept,
+    return {**en, "collected": len(articles), "forward": forward, "dropped_by_filter1": len(articles) - kept,
             "queued": kept, "blocked": bool(next_cursor.get("blocked_utc")), "cursor": next_cursor}
 
 
