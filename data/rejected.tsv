@@ -609,3 +609,7 @@ https://www.mql5.com/en/articles/5226	no_test_results	50,000 completed orders in
 https://www.mql5.com/en/articles/5178	no_test_results	Trading account monitoring is an indispensable trader's tool	len=6741 edge=13 proof=2 test=2 grid=0
 https://www.mql5.com/en/articles/4368	martingale_grid	How to create Requirements Specification for ordering a trading robot	len=34169 edge=160 proof=39 test=19 grid=7
 https://www.mql5.com/en/articles/4951	martingale_grid	Visual strategy builder. Creating trading robots without programming	len=31914 edge=74 proof=84 test=11 grid=4
+https://www.mql5.com/en/articles/4225	no_test_results	Deep Neural Networks (Part V). Bayesian optimization of DNN hyperparameters	len=5707 edge=42 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/25384	no_trading_logic	Genetic Optimization That Stalls: An Input-Space Guard for the MetaTrader 5 Strategy Tester	len=45000 edge=7 proof=5 test=114 grid=0
+https://www.mql5.com/en/articles/14017	no_test_results	Neural Networks in Practice: Reading PNG Images from MNIST	len=37239 edge=8 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/13913	no_test_results	Neural Networks in Practice: Manual Backpropagation	len=35488 edge=18 proof=0 test=4 grid=0
