@@ -613,3 +613,70 @@ https://www.mql5.com/en/articles/4225	no_test_results	Deep Neural Networks (Part
 https://www.mql5.com/en/articles/25384	no_trading_logic	Genetic Optimization That Stalls: An Input-Space Guard for the MetaTrader 5 Strategy Tester	len=45000 edge=7 proof=5 test=114 grid=0
 https://www.mql5.com/en/articles/14017	no_test_results	Neural Networks in Practice: Reading PNG Images from MNIST	len=37239 edge=8 proof=0 test=3 grid=0
 https://www.mql5.com/en/articles/13913	no_test_results	Neural Networks in Practice: Manual Backpropagation	len=35488 edge=18 proof=0 test=4 grid=0
+https://www.quantbeckman.com/p/why-did-the-trade-lose-money	en:title:podcast	Podcast: Why did the trade lose money?	len=390 edge=2 proof=0 test=0 grid=0
+https://alphaarchitect.com/tail-beta-fund-flows-once-bitten-twice-shy	en:no_trading_logic	Investors Hate Tail Risk Beta Thanks Captain Obvious	len=387 edge=0 proof=0 test=1 grid=0
+https://www.vertoxquant.com/p/quant-data-guide	en:no_trading_logic	How to Get All the Data I Use in My Articles	len=392 edge=0 proof=0 test=0 grid=0
+https://alphaarchitect.com/government-bond-diversification	en:no_trading_logic	The Price of Bond-Market Protection	len=399 edge=0 proof=0 test=0 grid=0
+https://fx2owl.com/research/january-barometer	en:no_trading_logic	As goes January, so goes the year? Does the January barometer work	len=390 edge=0 proof=0 test=0 grid=0
+https://quanterlab.com/research/o-neil-s-can-slim-taken-apart-twenty-years-on-the-s-p-500-as-it-stood	en:no_trading_logic	O’Neil’s CAN SLIM: where it comes from, each letter tested, and what still works	len=394 edge=0 proof=1 test=0 grid=0
+https://alphaarchitect.com/leveraged-etf-performance	en:no_trading_logic	A Positive Average Daily Return Can Hide a Loss	len=392 edge=0 proof=0 test=0 grid=0
+https://blog.harbourfronts.com/2026/12/05/drawdown-management-and-recovery-probabilities	en:no_trading_logic	Drawdown Management and Recovery Probabilities	len=396 edge=0 proof=6 test=0 grid=0
+https://quantpedia.com/earnings-calendar-seasonality-in-spy-which-month-of-the-quarter-to-own	en:no_trading_logic	Earnings Season Timing Rules for Holding SPY	len=389 edge=0 proof=0 test=0 grid=0
+https://fx2owl.com/research/buy-the-dip-60-40	en:no_trading_logic	Buy the dip? A 150-year check of the market’s favourite advice	len=394 edge=0 proof=1 test=1 grid=0
+https://fx2owl.com/research/inverted-yield-curve-sell-stocks	en:no_trading_logic	Sell stocks when the yield curve inverts? It worked for 35 years, then stopped	len=395 edge=0 proof=0 test=0 grid=0
+https://portfoliooptimizer.io/blog/capital-market-assumptions-estimating-bitcoin-forward-10-year-return	en:noise:bitcoin	Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return	len=392 edge=1 proof=0 test=0 grid=0
+https://alphaarchitect.com/household-biases-stock-prices	en:no_trading_logic	Noise Traders Matter! How Household Biases Show Up in Stock Prices	len=382 edge=0 proof=0 test=1 grid=0
+https://nikolai-alexander.com/research/shorting-leveraged-etfs.html	en:no_trading_logic	Shorting leveraged ETFs: the decay is built in, so how often does the short still go against you?	len=396 edge=0 proof=0 test=0 grid=0
+https://quantifiableedges.com/extraordinarily-strong-and-persistent-selling-suggests-possible-washout-and-intermediate-term-rally	en:no_trading_logic	Strong and Persistent Selling Suggests Possible Washout and Intermediate-Term Rally	len=389 edge=0 proof=0 test=0 grid=0
+https://www.quantitativo.com/p/the-intersection-of-expected-returns	en:no_trading_logic	The Intersection of Expected Returns	len=367 edge=0 proof=0 test=0 grid=0
+https://quantpedia.com/quantpedia-in-november-2026	en:title:quantpedia in	Quantpedia in November 2026	len=344 edge=0 proof=1 test=2 grid=0
+https://quantpedia.com/quantpedia-in-october-2026	en:title:quantpedia in	Quantpedia in October 2026	len=335 edge=0 proof=1 test=2 grid=0
+https://arxiv.org/abs/2612.29093	en:no_test_results	AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing	len=1811 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.28446	en:no_trading_logic	Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint	len=1532 edge=0 proof=1 test=0 grid=0
+https://arxiv.org/abs/2612.28139	en:no_test_results	Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators	len=945 edge=2 proof=0 test=1 grid=1
+https://arxiv.org/abs/2612.26164	en:no_test_results	TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans	len=1262 edge=3 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.25661	en:no_core_words	Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility	len=990 edge=2 proof=2 test=0 grid=1
+https://arxiv.org/abs/2612.25552	en:no_test_results	Field theory and intrinsic metric of the implied volatility surface	len=1876 edge=5 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.24839	en:no_trading_logic	Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion	len=1386 edge=3 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.23261	en:no_test_results	Can a Fund Deliver a Forecast?	len=1030 edge=2 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.23208	en:no_trading_logic	Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review	len=1640 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.22065	en:no_trading_logic	Markovian Anticipated Backward Stochastic Differential Equations and Their Time Discretization	len=853 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.21695	en:noise	Probabilistic mid-price forecasting with relative order book representations	len=1072 edge=5 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.21541	en:no_core_words	Corporate Bond Valuation with Machine Learning: Model Choice and Investment Performance	len=766 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.21344	en:no_test_results	Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days	len=1716 edge=4 proof=0 test=2 grid=0
+https://arxiv.org/abs/2612.20293	en:no_test_results	Factor-splitting tensor trains for high-accuracy pricing of worst-of autocallables	len=1562 edge=3 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.20291	en:no_trading_logic	The CDS-Bond Basis in Mature Markets and Implications for Russia	len=955 edge=0 proof=1 test=0 grid=0
+https://arxiv.org/abs/2612.20289	en:no_test_results	Hyperbolic Geometry of Correlation	len=1274 edge=9 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.19711	en:no_trading_logic	Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation	len=1305 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.19691	en:no_test_results	Spectral pricing of Asian options under tiled local volatility	len=1333 edge=2 proof=1 test=1 grid=0
+https://arxiv.org/abs/2612.19340	en:no_test_results	The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact	len=1567 edge=3 proof=1 test=0 grid=0
+https://arxiv.org/abs/2612.18797	en:noise:bitcoin	What Can Machine Learning Learn About Bitcoin's Next-Day Direction?	len=1870 edge=14 proof=4 test=1 grid=0
+https://arxiv.org/abs/2612.18482	en:no_trading_logic	Feynman-Kac forward-backward interference for quantum option pricing	len=1339 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.18365	en:noise:market making	Market Making and Informed Trading: Leakage of Information and Adverse Selection	len=881 edge=5 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.17923	en:no_core_words	Expected Returns and Large Language Models	len=827 edge=3 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.16166	en:no_trading_logic	Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost	len=1705 edge=0 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.16128	en:no_test_results	Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach	len=1346 edge=1 proof=2 test=0 grid=0
+https://arxiv.org/abs/2612.15979	en:no_trading_logic	Exact Simulation of the SABR Model: The General Case	len=1329 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.15955	en:no_test_results	rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics	len=1688 edge=1 proof=0 test=2 grid=0
+https://arxiv.org/abs/2612.15892	en:noise:blockchain	Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains	len=1614 edge=1 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.15702	en:no_core_words	Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance	len=1157 edge=6 proof=3 test=0 grid=0
+https://arxiv.org/abs/2612.14020	en:title:conference	Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions	len=990 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.12276	en:no_trading_logic	Invisible Hand Theorem at Walras's Bourse	len=1342 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.12087	en:no_trading_logic	Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework	len=1124 edge=0 proof=1 test=2 grid=0
+https://arxiv.org/abs/2612.12082	en:no_test_results	Fractional distributions and polynomially tilted stable law	len=1752 edge=2 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.11615	en:no_trading_logic	Common shock multivariate Hawkes processes and multiscale statistical calibration	len=967 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.11507	en:no_core_words	Forecasting Index Rebalancing with Private Inventories	len=1337 edge=6 proof=2 test=1 grid=0
+https://arxiv.org/abs/2612.10760	en:noise:mining	Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX	len=1760 edge=5 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.10372	en:no_core_words	Cost-aware inventory control in RFQ markets	len=1707 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.10349	en:no_trading_logic	Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes	len=1222 edge=0 proof=1 test=1 grid=0
+https://arxiv.org/abs/2612.09863	en:no_test_results	Spectral pricing of Parisian options under piecewise-constant local volatility	len=1362 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.09851	en:no_test_results	One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly	len=1705 edge=4 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.09652	en:no_test_results	Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint	len=1324 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.08991	en:no_core_words	What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library	len=1422 edge=2 proof=0 test=2 grid=0
+https://arxiv.org/abs/2612.08823	en:no_test_results	Context Trading in the G20 Context	len=572 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.08253	en:no_core_words	Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves	len=1737 edge=2 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.07502	en:no_trading_logic	Beyond classical diffusion: Do quantum walks improve the characterization of option prices?	len=1274 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.06837	en:no_test_results	Nonlinear range accruals under time-dependent local volatility	len=754 edge=1 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.06476	en:no_trading_logic	Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection	len=1298 edge=3 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/13952	no_trading_logic	Neural Network in Practice: Building a Chain of Perceptrons	len=34270 edge=4 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/20608	no_trading_logic	Eco-inspired Evolutionary Algorithm (ECO)	len=45000 edge=4 proof=2 test=10 grid=0
