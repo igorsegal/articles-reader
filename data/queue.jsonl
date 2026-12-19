@@ -512,3 +512,19 @@
 {"url": "https://www.mql5.com/en/articles/24249", "title": "Machine Learning Under Constraint (Part 2): Calibrating Position Size to the Remaining Drawdown Budget", "published_year": 2026}
 {"url": "https://www.mql5.com/en/articles/24032", "title": "Self-Optimizing Expert Advisors in MQL5 (Part 19): Parameter Optimization For Time-Lagged Independent Components Analysis (2)", "published_year": 2026}
 {"url": "https://www.mql5.com/en/articles/24237", "title": "Machine Learning Under Constraint (Part 1): A Configurable Rule Set for Prop-Firm Position Sizing", "published_year": 2026}
+{"url": "https://yuratrading.com/blogs/algotradinghub-templates-tested", "title": "AlgoTradingHub Templates Backtested: 6 Tested, None Passed", "published_year": 2026}
+{"url": "https://quantpedia.com/dont-mix-what-should-be-separated-why-combining-value-and-momentum-signals-destroys-alpha", "title": "Don’t Mix What Should Be Separated: Why Combining Value and Momentum Signals Destroys Alpha", "published_year": 2026}
+{"url": "https://arxiv.org/abs/2612.26674", "title": "On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/20540", "title": "Dandelion Optimizer (DO)", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/24057", "title": "MetaTrader 5 Machine Learning Blueprint (Part 20): Denoising, Detoning, and Clustering the Feature Correlation Matrix", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/20430", "title": "Deterministic Dendritic Cell Algorithm (dDCA)", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/20518", "title": "Quantum Computing and Gradient Boosting in EURUSD Trading", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/23754", "title": "Motifs and Discords: Building a Matrix Profile from Scratch", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/23719", "title": "Distribution-Free Price Channels in MQL5: Quantile Regression by Iteratively Reweighted Least Squares", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/23700", "title": "Online Machine Learning for Trade Signal Filtering in MQL5 (Part 1): A Trade Signal Filter That Learns from Closed Trades", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/20329", "title": "Fast Integration of a Large Language Model with MetaTrader 5 (Part II): Fine-Tuning on Real Data, Backtesting, and Live Trading by the Model", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/23405", "title": "Self Optimizing Expert Advisors in MQL5 (Part 18): Time Lagged Independent Components Analysis", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/20346", "title": "Differential Search Algorithm (DSA)", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/23674", "title": "Foundation Models for Trading (Part II): Decoding, Autoregression, and an Exact KV-Cache", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/23659", "title": "Feature Engineering for ML (Part 13): Trend-Scanning Features in Python", "published_year": 2026}
+{"url": "https://www.mql5.com/en/articles/23656", "title": "Learnable Curves, Not Weights: A Kolmogorov-Arnold Network from Scratch", "published_year": 2026}

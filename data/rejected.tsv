@@ -680,3 +680,5 @@ https://arxiv.org/abs/2612.06837	en:no_test_results	Nonlinear range accruals und
 https://arxiv.org/abs/2612.06476	en:no_trading_logic	Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection	len=1298 edge=3 proof=0 test=1 grid=0
 https://www.mql5.com/en/articles/13952	no_trading_logic	Neural Network in Practice: Building a Chain of Perceptrons	len=34270 edge=4 proof=0 test=1 grid=0
 https://www.mql5.com/en/articles/20608	no_trading_logic	Eco-inspired Evolutionary Algorithm (ECO)	len=45000 edge=4 proof=2 test=10 grid=0
+https://www.mql5.com/en/articles/20590	no_test_results	Markov Chain Monte Carlo Sampling Methods: The HMC Algorithm	len=34967 edge=30 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/23676	title:library for	Beyond the Mean and Standard Deviation: A Robust Statistics Library for MQL5 Indicators	len=45000 edge=34 proof=2 test=7 grid=0
