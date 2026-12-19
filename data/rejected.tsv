@@ -709,3 +709,7 @@ https://www.mql5.com/en/articles/22096	no_test_results	Foundation Models in Trad
 https://www.mql5.com/en/articles/17874	no_trading_logic	Chaos optimization algorithm (COA): Continued	len=40208 edge=6 proof=4 test=23 grid=0
 https://www.mql5.com/en/articles/17760	no_trading_logic	Coral Reefs Optimization (CRO)	len=45000 edge=3 proof=3 test=15 grid=0
 https://www.mql5.com/en/articles/17688	no_trading_logic	Battle Royale Optimizer (BRO)	len=34787 edge=4 proof=4 test=24 grid=0
+https://www.mql5.com/en/articles/21603	no_trading_logic	Unified Validation Pipeline Against Backtest Overfitting	len=3087 edge=3 proof=4 test=8 grid=0
+https://www.mql5.com/en/articles/17497	no_trading_logic	Neuroboids Optimization Algorithm 2 (NOA2)	len=45000 edge=0 proof=1 test=1 grid=0
+https://www.mql5.com/en/articles/17167	no_trading_logic	Central Force Optimization (CFO) algorithm	len=41778 edge=4 proof=4 test=20 grid=0
+https://www.mql5.com/en/articles/17380	no_trading_logic	Successful Restaurateur Algorithm (SRA)	len=31031 edge=4 proof=7 test=22 grid=0
