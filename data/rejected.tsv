@@ -702,3 +702,10 @@ https://www.mql5.com/en/articles/18759	no_test_results	Quantum Neural Network in
 https://www.mql5.com/en/articles/18661	no_test_results	Analyzing Price Time Gaps in MQL5 (Part II): Creating a Heat Map of Liquidity Distribution Over Time	len=12360 edge=17 proof=2 test=2 grid=0
 https://www.mql5.com/en/articles/22610	no_test_results	Joint Recurrence Quantification Analysis (JRQA) in MQL5: Detecting Simultaneous Recurrence in Two Series	len=39420 edge=111 proof=3 test=1 grid=0
 https://www.mql5.com/en/articles/18227	no_test_results	Covariance Matrix Adaptation Evolution Strategy (CMA-ES)	len=45000 edge=12 proof=1 test=1 grid=0
+https://www.mql5.com/en/articles/18354	no_trading_logic	Biogeography-Based Optimization (BBO)	len=40050 edge=1 proof=5 test=20 grid=0
+https://www.mql5.com/en/articles/22015	no_test_results	Feature Engineering for ML (Part 2): Implementing Fixed-Width Fractional Differentiation in MQL5	len=25289 edge=62 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/18154	no_trading_logic	Deterministic Oscillatory Search (DOS)	len=30970 edge=4 proof=3 test=19 grid=0
+https://www.mql5.com/en/articles/22096	no_test_results	Foundation Models in Trading: Time Series Forecasting with Google's TimesFM 2.5 in MetaTrader 5	len=31568 edge=140 proof=0 test=2 grid=0
+https://www.mql5.com/en/articles/17874	no_trading_logic	Chaos optimization algorithm (COA): Continued	len=40208 edge=6 proof=4 test=23 grid=0
+https://www.mql5.com/en/articles/17760	no_trading_logic	Coral Reefs Optimization (CRO)	len=45000 edge=3 proof=3 test=15 grid=0
+https://www.mql5.com/en/articles/17688	no_trading_logic	Battle Royale Optimizer (BRO)	len=34787 edge=4 proof=4 test=24 grid=0
