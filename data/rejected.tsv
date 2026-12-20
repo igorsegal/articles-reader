@@ -725,3 +725,5 @@ https://www.mql5.com/en/articles/19188	no_test_results	Dynamic mode decompositio
 https://www.mql5.com/en/articles/16655	no_trading_logic	Black Hole Algorithm (BHA)	len=31708 edge=5 proof=5 test=19 grid=0
 https://www.mql5.com/en/articles/17110	no_test_results	Analyzing binary code of prices on the exchange (Part II): Converting to BIP39 and writing GPT model	len=15508 edge=21 proof=0 test=1 grid=0
 https://www.mql5.com/en/articles/16588	no_trading_logic	Artificial Tribe Algorithm (ATA)	len=33029 edge=5 proof=3 test=19 grid=0
+https://www.mql5.com/en/articles/16276	no_trading_logic	Atomic Orbital Search (AOS) algorithm	len=45000 edge=0 proof=3 test=10 grid=0
+https://www.mql5.com/en/articles/16296	no_trading_logic	Training a multilayer perceptron using the Levenberg-Marquardt algorithm	len=4226 edge=0 proof=0 test=9 grid=0
