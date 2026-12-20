@@ -727,3 +727,6 @@ https://www.mql5.com/en/articles/17110	no_test_results	Analyzing binary code of 
 https://www.mql5.com/en/articles/16588	no_trading_logic	Artificial Tribe Algorithm (ATA)	len=33029 edge=5 proof=3 test=19 grid=0
 https://www.mql5.com/en/articles/16276	no_trading_logic	Atomic Orbital Search (AOS) algorithm	len=45000 edge=0 proof=3 test=10 grid=0
 https://www.mql5.com/en/articles/16296	no_trading_logic	Training a multilayer perceptron using the Levenberg-Marquardt algorithm	len=4226 edge=0 proof=0 test=9 grid=0
+https://www.mql5.com/en/articles/16164	no_trading_logic	ALGLIB library optimization methods (Part II)	len=6369 edge=1 proof=1 test=5 grid=0
+https://www.mql5.com/en/articles/18133	no_trading_logic	Overcoming The Limitation of Machine Learning (Part 2): Lack of Reproducibility	len=3721 edge=2 proof=2 test=0 grid=0
+https://www.mql5.com/en/articles/15921	no_trading_logic	Atmosphere Clouds Model Optimization (ACMO): Practice	len=42276 edge=3 proof=3 test=15 grid=0
