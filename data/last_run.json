@@ -1,13 +1,13 @@
 {
  "status": "finished",
- "started_utc": "2026-12-20 13:27:55",
+ "started_utc": "2026-12-20 17:59:44",
  "batch": "15",
  "en_queued": 2,
  "en_dropped": 0,
  "collected": 15,
  "forward": 0,
- "dropped_by_filter1": 3,
- "queued": 12,
+ "dropped_by_filter1": 5,
+ "queued": 10,
  "blocked": false,
  "cursor": {
   "section_idx": 1,
@@ -16,6 +16,6 @@
   "backfill_completed": false,
   "order": 2
  },
- "finished_utc": "2026-12-20 13:31:06",
- "queue_total": 640
+ "finished_utc": "2026-12-20 18:03:20",
+ "queue_total": 652
 }
