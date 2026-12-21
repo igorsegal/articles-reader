@@ -750,3 +750,16 @@ https://www.mql5.com/en/articles/15080	no_trading_logic	Chemical reaction optimi
 https://www.mql5.com/en/articles/16390	no_trading_logic	Data Science and ML (Part 32): Keeping your AI models updated, Online Learning	len=3613 edge=0 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/16300	no_test_results	From Python to MQL5: A Journey into Quantum-Inspired Trading Systems	len=6311 edge=32 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/15014	no_trading_logic	Most notable Artificial Cooperative Search algorithm modifications (ACSm)	len=39868 edge=3 proof=2 test=10 grid=0
+https://arxiv.org/abs/2612.31148	en:noise:limit order book	Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book	len=1372 edge=6 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.30892	en:no_core_words	Beyond regulatory VaR: The impact of internal ES on portfolio selection	len=1144 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.30728	en:no_test_results	Building AI Agents for Nonstationary Environments in Finance and Beyond	len=1691 edge=0 proof=1 test=1 grid=0
+https://arxiv.org/abs/2612.30542	en:no_core_words	FNUG: Factor-Neutral Update Gating for Anchored Option Hedging	len=1822 edge=1 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.29968	en:no_trading_logic	Stop-Gradient Compound BSDEs for Path-Dependent Optimal Stopping: Interface Bias and Error Analysis	len=1289 edge=0 proof=0 test=1 grid=1
+https://arxiv.org/abs/2612.29770	en:no_trading_logic	The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation	len=1383 edge=0 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/15004	no_trading_logic	Artificial Cooperative Search (ACS) algorithm	len=35920 edge=6 proof=4 test=11 grid=0
+https://www.mql5.com/en/articles/13696	no_trading_logic	Neural Network in Practice: Straight Line Function	len=21631 edge=1 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/16190	no_test_results	Feature selection and dimensionality reduction using principal components	len=45000 edge=38 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/13670	no_trading_logic	Neural Network in Practice: Least Squares	len=34647 edge=2 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/13647	no_trading_logic	Matrix Factorization: A more practical modeling	len=25665 edge=3 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/14878	no_trading_logic	Сode Lock Algorithm (CLA)	len=33133 edge=2 proof=3 test=13 grid=0
+https://www.mql5.com/en/articles/15585	title:stock market	Data Science and ML(Part 30): The Power Couple for Predicting the Stock Market, Convolutional Neural Networks(CNNs) and Recurrent Neural Networks(RNNs)	len=20522 edge=73 proof=5 test=33 grid=0
