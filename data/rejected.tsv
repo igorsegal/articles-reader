@@ -763,3 +763,12 @@ https://www.mql5.com/en/articles/13670	no_trading_logic	Neural Network in Practi
 https://www.mql5.com/en/articles/13647	no_trading_logic	Matrix Factorization: A more practical modeling	len=25665 edge=3 proof=0 test=1 grid=0
 https://www.mql5.com/en/articles/14878	no_trading_logic	Сode Lock Algorithm (CLA)	len=33133 edge=2 proof=3 test=13 grid=0
 https://www.mql5.com/en/articles/15585	title:stock market	Data Science and ML(Part 30): The Power Couple for Predicting the Stock Market, Convolutional Neural Networks(CNNs) and Recurrent Neural Networks(RNNs)	len=20522 edge=73 proof=5 test=33 grid=0
+https://blog.aperiodic.io/p/quant-reads-weekly-4-bitcoin-next-day-direction	en:noise:bitcoin	Can machine learning predict Bitcoin’s next-day direction?	len=391 edge=3 proof=0 test=1 grid=0
+https://quanterlab.com/research/peter-lynch-s-peg-taken-apart-twenty-years-on-the-s-p-500-as-it-stood	en:no_trading_logic	Peter Lynch’s PEG on the S&P 500	len=385 edge=0 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/14841	no_trading_logic	Comet Tail Algorithm (CTA)	len=32866 edge=5 proof=4 test=10 grid=0
+https://www.mql5.com/en/articles/14789	no_trading_logic	Turtle Shell Evolution Algorithm (TSEA)	len=39273 edge=7 proof=3 test=12 grid=0
+https://www.mql5.com/en/articles/14622	no_trading_logic	Brain Storm Optimization algorithm (Part II): Multimodality	len=34308 edge=3 proof=4 test=11 grid=0
+https://www.mql5.com/en/articles/14707	no_trading_logic	Brain Storm Optimization algorithm (Part I): Clustering	len=25141 edge=4 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/13646	no_test_results	Matrix Factorization: The Basics	len=30074 edge=15 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/13656	no_trading_logic	Neural Network in Practice: Secant Line	len=29742 edge=7 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/14491	no_trading_logic	Population optimization algorithms: Bird Swarm Algorithm (BSA)	len=37086 edge=6 proof=3 test=14 grid=0
