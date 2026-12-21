@@ -774,3 +774,14 @@ https://www.mql5.com/en/articles/13656	no_trading_logic	Neural Network in Practi
 https://www.mql5.com/en/articles/14491	no_trading_logic	Population optimization algorithms: Bird Swarm Algorithm (BSA)	len=37086 edge=6 proof=3 test=14 grid=0
 https://www.mql5.com/en/articles/14576	no_trading_logic	Population optimization algorithms: Boids Algorithm	len=37560 edge=4 proof=4 test=7 grid=0
 https://www.mql5.com/en/articles/14413	no_trading_logic	Role of random number generator quality in the efficiency of optimization algorithms	len=27536 edge=2 proof=2 test=26 grid=0
+https://www.mql5.com/en/articles/15101	no_trading_logic	MQL5 Wizard Techniques you should know (Part 23): CNNs	len=4944 edge=4 proof=0 test=2 grid=0
+https://www.mql5.com/en/articles/14162	no_trading_logic	Population optimization algorithms: Artificial Multi-Social Search Objects (MSO)	len=41378 edge=1 proof=2 test=6 grid=0
+https://www.mql5.com/en/articles/14136	no_trading_logic	Population optimization algorithms: Evolution of Social Groups (ESG)	len=35919 edge=4 proof=4 test=13 grid=0
+https://www.mql5.com/en/articles/13920	no_trading_logic	Integrate Your Own LLM into EA (Part 3): Training Your Own LLM with CPU	len=26853 edge=5 proof=2 test=10 grid=0
+https://www.mql5.com/en/articles/14199	no_trading_logic	Spurious Regressions in Python	len=3756 edge=6 proof=0 test=3 grid=0
+https://www.mql5.com/en/articles/14040	no_trading_logic	Population optimization algorithms: Binary Genetic Algorithm (BGA). Part II	len=40340 edge=7 proof=5 test=14 grid=0
+https://www.mql5.com/en/articles/13813	no_trading_logic	Developing an MQL5 RL agent with RestAPI integration (Part 3): Creating automatic moves and test scripts in MQL5	len=32361 edge=6 proof=5 test=96 grid=0
+https://www.mql5.com/en/articles/14053	no_test_results	Population optimization algorithms: Binary Genetic Algorithm (BGA). Part I	len=28311 edge=9 proof=0 test=1 grid=0
+https://www.mql5.com/en/articles/14865	no_test_results	A feature selection algorithm using energy based learning in pure MQL5	len=28748 edge=85 proof=0 test=4 grid=0
+https://www.mql5.com/en/articles/14651	title:gui	Introduction to MQL5 (Part 7): Beginner's Guide to Building Expert Advisors and Utilizing AI-Generated Code in MQL5	len=5202 edge=2 proof=0 test=0 grid=0
+https://www.mql5.com/en/articles/14845	no_trading_logic	MQL5 Wizard Techniques you should know (Part 18): Neural Architecture Search with Eigen Vectors	len=17585 edge=7 proof=2 test=9 grid=0
