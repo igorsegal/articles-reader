@@ -2079,3 +2079,4 @@ https://arxiv.org/abs/2612.31948
 https://arxiv.org/abs/2612.31908
 https://arxiv.org/abs/2612.31824
 https://arxiv.org/abs/2612.34649
+https://quantpedia.com/the-internal-bar-strength-effect-revisited-ii-calendar-and-trend-robustness-of-the-ibs-after-2013
