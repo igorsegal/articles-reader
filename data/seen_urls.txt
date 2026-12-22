@@ -2070,3 +2070,12 @@ https://www.mql5.com/en/articles/14845
 https://danielebianchi.substack.com/p/where-trading-costs-belong-in-a-machine
 https://blog.aperiodic.io/p/order-book-imbalance-explained
 https://quanterlab.com/research/four-ways-to-size-a-thirty-stock-factor-portfolio-tested-on-price-to-sales-and
+https://www.handelsmeisterei.de/papers/08-broker-commissions
+https://alphaarchitect.com/leveraged-etf-flows
+https://arxiv.org/abs/2612.35397
+https://arxiv.org/abs/2612.34912
+https://arxiv.org/abs/2612.32135
+https://arxiv.org/abs/2612.31948
+https://arxiv.org/abs/2612.31908
+https://arxiv.org/abs/2612.31824
+https://arxiv.org/abs/2612.34649

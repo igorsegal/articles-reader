@@ -785,3 +785,11 @@ https://www.mql5.com/en/articles/14053	no_test_results	Population optimization a
 https://www.mql5.com/en/articles/14865	no_test_results	A feature selection algorithm using energy based learning in pure MQL5	len=28748 edge=85 proof=0 test=4 grid=0
 https://www.mql5.com/en/articles/14651	title:gui	Introduction to MQL5 (Part 7): Beginner's Guide to Building Expert Advisors and Utilizing AI-Generated Code in MQL5	len=5202 edge=2 proof=0 test=0 grid=0
 https://www.mql5.com/en/articles/14845	no_trading_logic	MQL5 Wizard Techniques you should know (Part 18): Neural Architecture Search with Eigen Vectors	len=17585 edge=7 proof=2 test=9 grid=0
+https://alphaarchitect.com/leveraged-etf-flows	en:no_trading_logic	Dip Buying Persists in Leveraged Single-Stock Funds	len=394 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.35397	en:no_trading_logic	Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model	len=1485 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.34912	en:no_test_results	Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR	len=901 edge=3 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.32135	en:no_trading_logic	Do Large Return Movements Strengthen Global Equity Connectedness? Evidence from Developed Markets and India	len=1507 edge=0 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.31948	en:no_core_words	How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors	len=1323 edge=3 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.31908	en:no_trading_logic	Rank-dependent utility maximization under a variance constraint	len=1629 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.31824	en:noise	Parameter Selection for Topological Data Analysis of Financial Market Instabilities	len=856 edge=2 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.34649	en:no_test_results	Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals	len=983 edge=0 proof=2 test=0 grid=0
