@@ -793,3 +793,7 @@ https://arxiv.org/abs/2612.31948	en:no_core_words	How Much Do You Earn as a Stoc
 https://arxiv.org/abs/2612.31908	en:no_trading_logic	Rank-dependent utility maximization under a variance constraint	len=1629 edge=0 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.31824	en:noise	Parameter Selection for Topological Data Analysis of Financial Market Instabilities	len=856 edge=2 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.34649	en:no_test_results	Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals	len=983 edge=0 proof=2 test=0 grid=0
+https://arxiv.org/abs/2612.37581	en:no_trading_logic	Additive Mixtures for Fast S&P 500/VIX Joint Calibration	len=1058 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.37253	en:no_test_results	Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process	len=1356 edge=2 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.36993	en:no_test_results	Taming SANOS: Calibration by Discrete Local Volatility	len=1240 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.36754	en:no_core_words	Entropy and Randomness of Financial Time Series: Models, Tests, Applications	len=1128 edge=3 proof=0 test=1 grid=0
