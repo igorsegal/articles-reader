@@ -797,3 +797,7 @@ https://arxiv.org/abs/2612.37581	en:no_trading_logic	Additive Mixtures for Fast 
 https://arxiv.org/abs/2612.37253	en:no_test_results	Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process	len=1356 edge=2 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.36993	en:no_test_results	Taming SANOS: Calibration by Discrete Local Volatility	len=1240 edge=1 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.36754	en:no_core_words	Entropy and Randomness of Financial Time Series: Models, Tests, Applications	len=1128 edge=3 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.39489	en:no_trading_logic	Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers	len=1297 edge=0 proof=2 test=0 grid=0
+https://arxiv.org/abs/2612.39081	en:no_core_words	Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking	len=1498 edge=5 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.38058	en:no_core_words	Online portfolio selection with regret $O(d \log T)$ in memory and time per round independent of $T$	len=1917 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.37911	en:no_core_words	SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing	len=1687 edge=11 proof=2 test=0 grid=0
