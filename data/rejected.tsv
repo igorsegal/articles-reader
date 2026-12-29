@@ -810,3 +810,9 @@ https://arxiv.org/abs/2612.40219	en:no_trading_logic	Maximum-Likelihood Value: A
 https://arxiv.org/abs/2612.40052	en:no_test_results	Non-Conservative Sinkhorn: Optimal Transport with Dissipation	len=1481 edge=0 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.39882	en:no_trading_logic	Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets	len=1420 edge=0 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.39817	en:no_core_words	Kernel conditional factor models	len=1232 edge=0 proof=0 test=0 grid=0
+https://quanterlab.com/research/financial-turbulence-taken-apart-kritzman-and-li-s-formula-as-a-switch-for-the	en:no_trading_logic	Financial turbulence index on the S&P 500	len=395 edge=0 proof=0 test=0 grid=0
+https://alphaarchitect.com/economist-bubble-warnings-crying-wolf	en:no_trading_logic	Did The Economist Cry Wolf on Bubbles for 170 Years?	len=384 edge=0 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.44373	en:no_trading_logic	Moment Characterizations and Nonparametric Testing for Stochastic Orders	len=1133 edge=0 proof=0 test=6 grid=0
+https://arxiv.org/abs/2612.42477	en:no_test_results	Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation	len=1189 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.42444	en:noise:market making	When Backtests Lie: Execution Assumptions in Learned Market Making	len=1916 edge=5 proof=4 test=4 grid=0
+https://arxiv.org/abs/2612.41768	en:no_test_results	State-Conditional Trading Behavior Across Onchain Execution Identities	len=618 edge=1 proof=1 test=1 grid=0
