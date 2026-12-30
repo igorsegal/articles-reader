@@ -816,3 +816,8 @@ https://arxiv.org/abs/2612.44373	en:no_trading_logic	Moment Characterizations an
 https://arxiv.org/abs/2612.42477	en:no_test_results	Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation	len=1189 edge=1 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.42444	en:noise:market making	When Backtests Lie: Execution Assumptions in Learned Market Making	len=1916 edge=5 proof=4 test=4 grid=0
 https://arxiv.org/abs/2612.41768	en:no_test_results	State-Conditional Trading Behavior Across Onchain Execution Identities	len=618 edge=1 proof=1 test=1 grid=0
+https://arxiv.org/abs/2612.47039	en:noise:limit order book	TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting	len=1554 edge=1 proof=1 test=0 grid=0
+https://arxiv.org/abs/2612.46667	en:no_test_results	CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval	len=1269 edge=3 proof=1 test=0 grid=0
+https://arxiv.org/abs/2612.46322	en:no_core_words	Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis	len=1209 edge=2 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.46032	en:no_trading_logic	PropAMMs: Liquidity Innovation and the Reincarnation of the Sandwich Attack	len=1355 edge=0 proof=1 test=1 grid=0
+https://arxiv.org/abs/2612.45911	en:no_core_words	Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents	len=1527 edge=0 proof=2 test=0 grid=0
