@@ -827,3 +827,9 @@ https://arxiv.org/abs/2612.48738	en:no_core_words	When Labels Are Scarce: Synthe
 https://arxiv.org/abs/2612.47527	en:no_test_results	The Price of Protection Against Adverse Residual Correlations	len=1549 edge=3 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.47514	en:no_trading_logic	Interest-rate sensitivities of extrapolated discount curves	len=1160 edge=0 proof=0 test=0 grid=0
 https://arxiv.org/abs/2612.47398	en:no_test_results	What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation	len=1431 edge=1 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.50826	en:no_test_results	Optimal Execution Games with Power-Law Transient Impact	len=1521 edge=0 proof=1 test=0 grid=0
+https://arxiv.org/abs/2612.50470	en:no_core_words	Stability of Linear Models Under Temporal Aggregation	len=942 edge=0 proof=0 test=1 grid=0
+https://arxiv.org/abs/2612.50316	en:no_trading_logic	Certifying Backup Quality in Solver Auctions: Optimal Nested Calibration Paths	len=1619 edge=0 proof=0 test=2 grid=0
+https://arxiv.org/abs/2612.50312	en:no_core_words	Priority Fees and Hedge Design in Cross-Venue Arbitrage between Centralized and Decentralized Exchanges	len=1129 edge=1 proof=0 test=0 grid=0
+https://arxiv.org/abs/2612.49985	en:no_test_results	Asymmetric Zumbach Feedback in Quadratic Hawkes Processes: Stationarity and Crash Barriers	len=1332 edge=2 proof=0 test=2 grid=0
+https://arxiv.org/abs/2612.49434	en:no_test_results	Functional ANOVA Regression with a Frozen Tabular Foundation Model	len=1034 edge=7 proof=0 test=1 grid=0
